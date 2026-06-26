@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <title>Dashboard - Designer</title>
+</head>
+
+<body>
+  <div class="sidebar">
+    <div class="logo"><i class="fas fa-cube"></i><span>Designer</span></div>
+    <ul class="menu">
+      <li class="active"><a href="#"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></a></li>
+      <li><a href="#"><i class="fas fa-user"></i><span>Profile</span></a></li>
+      <li><a href="#"><i class="fas fa-chart-bar"></i><span>Statistics</span></a></li>
+      <li><a href="#"><i class="fas fa-briefcase"></i><span>Careers</span></a></li>
+      <li><a href="#"><i class="fas fa-question-circle"></i><span>FAQ</span></a></li>
+      <li><a href="#"><i class="fas fa-star"></i><span>Testimonials</span></a></li>
+      <li><a href="#"><i class="fas fa-cog"></i><span>Settings</span></a></li>
+      <li><a href="#" class="logout"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a></li>
+    </ul>
+  </div>
+
+  <section class="main--content">
+    <div class="header--wrapper">
+      <div class="header--title">
+        <span>Primary</span>
+        <h2>Dashboard</h2>
+      </div>
+      <div class="user--infor">
+        <div class="search--box">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="search">
+        </div>
+        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=500&auto=format&fit=crop&q=60" alt="Foto de perfil">
+      </div>
+    </div>
+
+    <div class="card--container">
+      <h3 class="main--title">Today's data</h3>
+      <div class="card-wrapper">
+        <div class="payment--card">
+          <div class="card--header">
+            <div class="amount">
+              <span class="title">Payment amount</span>
+              <span class="amount--value">$<span data-count="500">0</span>.00</span>
+            </div>
+            <i class="fas fa-dollar-sign icon"></i>
+          </div>
+          <span class="card-detail">**** **** **** 3856</span>
+        </div>
+
+        <div class="payment--card light-red">
+          <div class="card--header">
+            <div class="amount">
+              <span class="title">Total orders</span>
+              <span class="amount--value"><span data-count="1240">0</span></span>
+            </div>
+            <i class="fas fa-shopping-cart icon"></i>
+          </div>
+          <span class="card-detail">+12% than last week</span>
+        </div>
+
+        <div class="payment--card light-blue">
+          <div class="card--header">
+            <div class="amount">
+              <span class="title">New customers</span>
+              <span class="amount--value"><span data-count="342">0</span></span>
+            </div>
+            <i class="fas fa-users icon"></i>
+          </div>
+          <span class="card-detail">+8% than last week</span>
+        </div>
+
+        <div class="payment--card light-green">
+          <div class="card--header">
+            <div class="amount">
+              <span class="title">Revenue</span>
+              <span class="amount--value">$<span data-count="18750">0</span></span>
+            </div>
+            <i class="fas fa-chart-line icon"></i>
+          </div>
+          <span class="card-detail">+24% than last month</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabular--wrapper">
+      <div class="chart--container">
+        <h3 class="main--title">Weekly sales</h3>
+        <div class="bar-chart" id="barChart"></div>
+      </div>
+
+      <div class="goal--container">
+        <h3 class="main--title">Monthly goal</h3>
+        <div class="progress-ring">
+          <svg width="160" height="160">
+            <circle class="ring-bg" cx="80" cy="80" r="65"></circle>
+            <circle class="ring-fill" cx="80" cy="80" r="65"></circle>
+          </svg>
+          <div class="ring-text"><span id="goalPct">0</span>%</div>
+        </div>
+        <p class="goal-note">Great job! You're almost there.</p>
+      </div>
+    </div>
+
+    <div class="table--wrapper">
+      <h3 class="main--title">Recent orders</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Customer</th>
+            <th>Product</th>
+            <th>Date</th>
+            <th>Amount</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="ordersBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
